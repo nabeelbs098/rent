@@ -12,7 +12,7 @@ public class LoginFrame {
     private JButton btnLogin;
 
     public LoginFrame() {
-        frame = new JFrame("V-RentX - Login");
+        frame = new JFrame("V-RentX - Login   ");
         frame.setSize(450, 300);
         frame.setLocationRelativeTo(null);
         frame.setLayout(null);
